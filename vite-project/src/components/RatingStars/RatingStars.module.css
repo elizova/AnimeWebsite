@@ -1,0 +1,21 @@
+.stars {
+    display: flex;
+    gap: 5px;
+}
+
+.star {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: #3a3a3a;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.star:hover {
+    transform: scale(1.2);
+}
+
+.filled {
+    color: #fff3a8;
+}

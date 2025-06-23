@@ -1,0 +1,43 @@
+.inputGroup {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.inputGroup input {
+    width: 85%;
+    padding: 12px 40px 12px 15px;
+    background-color: #3a3a3a;
+    border: 1px solid #3a3a3a;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.inputGroup input:focus {
+    outline: none;
+    border-color: #b5a8ff;
+}
+
+.errorInput {
+    border-color: #ffb3ba;
+}
+
+.toggleButton {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #fff3a8;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+.error {
+    color: #ffb3ba;
+    font-size: 0.8rem;
+    margin-top: 5px;
+    display: block;
+}

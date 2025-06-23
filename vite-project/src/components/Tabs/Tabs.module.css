@@ -1,0 +1,37 @@
+.tabsContainer {
+    background-color: #2a2a2a;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.tabsHeader {
+    display: flex;
+    border-bottom: 1px solid #3a3a3a;
+}
+
+.tab {
+    flex: 1;
+    padding: 12px 20px;
+    background: none;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s;
+    opacity: 0.7;
+}
+
+.tab:hover {
+    opacity: 1;
+    background-color: #3a3a3a;
+}
+
+.active {
+    opacity: 1;
+    color: #b5a8ff;
+    border-bottom: 2px solid #b5a8ff;
+}
+
+.tabsContent {
+    padding: 20px 0;
+}
