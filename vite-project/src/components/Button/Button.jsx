@@ -14,7 +14,7 @@ export default function Button({
 
     return (
         <button
-            className={`${styles.button} ${color}`}
+            className={styles.button}
             onClick={onClick}
             style={{ color: colorMap[color] }}
         >

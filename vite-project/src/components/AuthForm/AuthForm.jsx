@@ -35,12 +35,12 @@ export default function AuthForm({ mode = 'login', onSubmit }) {
         return Object.keys(newErrors).length === 0;
     };
 
-    const handleSubmit = useCallback((e) => {
+    const handleSubmit = (e) => {
         e.preventDefault();
         if (validate()) {
             onSubmit(formData);
         }
-    });
+    };
 
     return (
         <form onSubmit={handleSubmit} className={styles.form}>
